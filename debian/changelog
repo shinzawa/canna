@@ -1,3 +1,15 @@
+canna (3.7p3-1) unstable; urgency=low
+
+  * New upstream release
+  * Update Debian patches
+    01_mkrelease_autoconf213_debian.dpatch: update
+    02_debiandefines.dpatch: update
+    03_debian_useshareddir.dpatch: applies
+    04_platex.dpatch: applies
+    05_hppabuild.dpatch: Included upstream
+
+ -- Junichi Uekawa <dancer@debian.org>  Fri,  2 Jul 2004 18:50:26 +0900
+
 canna (3.7-7) unstable; urgency=low
 
   * de.po from Erik Schanze <schanzi_usenet@gmx.de> (closes: #250784)

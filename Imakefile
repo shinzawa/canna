@@ -1,11 +1,8 @@
-/* $Id: Imakefile,v 1.12.2.1 2003/10/12 11:58:17 aida_s Exp $ */
+/* $Id: Imakefile,v 1.12.2.4 2004/05/19 15:39:22 aida_s Exp $ */
 #include "./Canna.conf"
 
 #define IHaveSubdirs
 #define PassCDebugFlags 'CDEBUGFLAGS=$(CDEBUGFLAGS)'
-#ifndef ConfigureEnv
-# define ConfigureEnv CPPFLAGS='$(ALLDEFINES)' CC='$(CC)' CFLAGS='$(PURE_CFLAGS)'
-#endif
 #ifndef ConfigureArgs
 # define ConfigureArgs
 #endif
@@ -15,12 +12,13 @@
 # define CannaConfInet6 echo "/* #undef INET6 */"
 #endif
 
+      CANNAROOT = .
       WORLDOPTS = /* -k */
         SUBDIRS = lib canna server cmd dic misc doc
         INCLUDE = ./include/canna
      RKIINCLUDE = ./include/RKindep
         DEFINES = $(CANNA_DEFINES)
-CONFIGURE_CMD = ConfigureEnv IN_MAKE=yes ./configure --prefix=$(cannaPrefix) ConfigureArgs
+CONFIGURE_CMD = IN_MAKE=yes $(CANNAROOT)/confwrapper run ./configure --prefix=$(cannaPrefix) ConfigureArgs
 PURE_CFLAGS = $(CDEBUGFLAGS) $(CCOPTIONS) /* $(THREADS_CFLAGS) $(MODULE_CFLAGS) */
 supportOldWchar = SupportOldWchar
 
@@ -32,7 +30,7 @@ DependSubdirs($(SUBDIRS))
 clean::
 	$(RM) -r include cannaconf.h
 distclean::
-	$(RM) accanna.h config.log config.cache config.status pubconf.h
+	$(RM) accanna.h config.log config.cache config.status pubconf.h cwenv.sh
 
 includes:: cannaconf.h accanna.h pubconf.h
 	$(RM) -r include
@@ -44,9 +42,12 @@ cannaconf.h: Canna.conf
 	@echo "creating $@"
 #ifdef OS2Architecture
 	@echo "#ifndef CANNACONF_H" > junkjunk
-	@echo "#define CANNACONF_H" > junkjunk
-	@echo "#include \"accanna.h\"" > junkjunk
-	@echo "/* for cannaserver */" > junkjunk
+	@echo "#define CANNACONF_H" >> junkjunk
+	@echo "#include \"accanna.h\"" >> junkjunk
+	@echo "#ifdef malloc" >> junkjunk
+	@echo "# undef malloc" >> junkjunk
+	@echo "#endif" >> junkjunk
+	@echo "/* for cannaserver */" >> junkjunk
 	@echo "#define DICHOME '$(DicDir)'" >> junkjunk
 	@echo "#define ERRDIR '$(ErrDir)'" >> junkjunk
 	@echo "#define USE_INET_SOCKET" >> junkjunk
@@ -71,6 +72,9 @@ cannaconf.h: Canna.conf
 	@(echo "#ifndef CANNACONF_H";\
 	 echo "#define CANNACONF_H";  \
 	 echo "#include \"accanna.h\"";  \
+	 echo "#ifdef malloc"; \
+	 echo "# undef malloc"; \
+	 echo "#endif"; \
 	 echo "/* for cannaserver */";  \
 	 echo "#define DICHOME \"$(DicDir)\"";  \
 	 echo "#define ERRDIR \"$(ErrDir)\"";   \
@@ -108,8 +112,13 @@ XCOMM If you want to invoke configure explicitly, do "make config"
 config::
 	$(CONFIGURE_CMD)
 reconfig::
-	$(RM) config.cache
+	$(RM) config.cache cwenv.sh
 	$(CONFIGURE_CMD)
+XCOMM Invoked from confwrapper
+cwenv.sh:
+	$(CANNAROOT)/confwrapper mkenv CPPFLAGS $(ALLDEFINES) > $@
+	$(CANNAROOT)/confwrapper mkenv CC env $(CC) >> $@
+	$(CANNAROOT)/confwrapper mkenv CFLAGS $(PURE_CFLAGS) >> $@
 
 CANNAROOT = .
 SERVERDIR = server dic/phono dic/ideo

@@ -2,7 +2,7 @@
 ## 05_hppabuild.dpatch by Junichi Uekawa <dancer@debian.org>
 ##
 ## All lines beginning with `## DP:' are a description of the patch.
-## DP: patch to get HPPA Linux build.
+## DP: patch to get HPPA Linux build. applied upstream on 3.7p1
 
 if [ $# -ne 1 ]; then
     echo "`basename $0`: script expects -patch|-unpatch as argument" >&2
