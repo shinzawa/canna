@@ -1,0 +1,13 @@
+canna-utils
+canna-utils.substvars
+files
+libcanna1g
+libcanna1g-dev
+libcanna1g.postrm.debhelper
+libcanna1g.substvars
+patched
+postinst.debhelper
+postrm.debhelper
+prerm.debhelper
+substvars
+tmp

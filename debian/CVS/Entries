@@ -1,0 +1,36 @@
+/canna-utils.links/1.1.1.1/Fri Sep 26 13:21:23 2003//
+/conffiles/1.1.1.1/Fri Sep 26 13:21:23 2003//
+/config/1.1.1.1/Fri Sep 26 13:21:23 2003//
+/copyright/1.1.1.1/Fri Sep 26 13:21:23 2003//
+/dirs/1.1.1.1/Fri Sep 26 13:21:23 2003//
+/hosts.canna/1.1.1.1/Fri Sep 26 13:21:23 2003//
+/init/1.1.1.1/Fri Sep 26 13:21:23 2003//
+/libcanna1g-dev.files/1.1.1.1/Fri Sep 26 13:21:23 2003//
+/libcanna1g.config/1.1.1.1/Fri Sep 26 13:21:23 2003//
+/libcanna1g.dirs/1.1.1.1/Fri Sep 26 13:21:23 2003//
+/libcanna1g.postinst/1.1.1.1/Fri Sep 26 13:21:23 2003//
+/libcanna1g.postrm/1.1.1.1/Fri Sep 26 13:21:23 2003//
+/links/1.1.1.1/Fri Sep 26 13:21:23 2003//
+/postrm/1.1.1.1/Fri Sep 26 13:21:23 2003//
+/templates/1.1.1.1/Fri Sep 26 13:21:23 2003//
+/update-canna-dics_dir/1.1.1.1/Fri Sep 26 13:21:23 2003//
+/update-canna-dics_dir.8/1.1.1.1/Fri Sep 26 13:21:23 2003//
+D/patches////
+D/po////
+/libcanna1g.templates/1.2/Fri Sep 26 23:52:30 2003//
+/libcanna1g.docs/1.2/Sat Sep 27 00:15:42 2003//
+/canna-utils.docs/1.2/Sat Sep 27 00:15:28 2003//
+/.cvsignore/1.1/Sat Sep 27 00:20:38 2003//
+/TODO/1.1/Sat Sep 27 09:09:16 2003//
+/README.Debian/1.2/Thu Nov 20 21:30:47 2003//
+/libcanna1g.files/1.3/Sat Dec 20 06:27:13 2003//
+/chkconc.1/1.1/Sat Dec 20 08:04:48 2003//
+/canna-utils.files/1.2/Sat Dec 20 07:48:51 2003//
+/canlisp.1/1.1/Sat Dec 20 08:07:27 2003//
+/mergeword.1/1.1/Sat Dec 20 08:44:00 2003//
+/forsort.1/1.1/Sat Dec 20 08:47:02 2003//
+/rules/1.5/Sun Dec 28 05:58:26 2003//
+/postinst/1.2/Sun Dec 21 23:00:58 2003//
+/docs/1.3/Sun Dec 21 23:39:07 2003//
+/control/1.2/Sun Dec 21 23:31:09 2003//
+/changelog/1.13/Tue Jan 13 22:21:00 2004//
