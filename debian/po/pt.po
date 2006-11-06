@@ -1,0 +1,172 @@
+# Portuguese translation for canna debconf messages
+# Copyright (C) 2006 THE canna'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the canna package.
+# Ricardo Silva <ardoric@gmail.com>, 2006
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: canna 3.7p3-3\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2006-10-29 11:01+0100\n"
+"PO-Revision-Date: 2006-07-29 10:48+0100\n"
+"Last-Translator: Ricardo Silva <ardoric@gmail.com>\n"
+"Language-Team: Native Portuguese <traduz@debianpt.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Type: boolean
+#. Description
+#: ../templates:1001
+msgid "Do you want to run the Canna server ?"
+msgstr "Deseja correr o servidor Canna?"
+
+#. Type: boolean
+#. Description
+#: ../templates:1001
+msgid ""
+"This package contains the Canna server and server-related utilities. If you "
+"are only interested in these utilities, you can disable the Canna server "
+"here."
+msgstr ""
+"Este pacote contem o servidor Canna e utilitários relacionados. Se só está "
+"interessado nos utilitários pode desactivar o servidor Canna aqui."
+
+#. Type: boolean
+#. Description
+#: ../templates:2001
+#, fuzzy
+msgid "Do you want to connect to the Canna server from a remote host?"
+msgstr "Deseja conectar-se ao servidor Canna a partir de um anfitrião remoto?"
+
+#. Type: boolean
+#. Description
+#: ../templates:2001
+#, fuzzy
+msgid ""
+"The Canna server only allows connections via UNIX domain sockets when the `-"
+"inet' option is not specified.  This means that when the Canna server is "
+"started without the `-inet' option, only clients which run on the same host "
+"can connect to the server. Some clients such as, `egg' and `yc-el', do not "
+"support UNIX domain socket and require the `-inet' option, even if they run "
+"on the same host."
+msgstr ""
+"O servidor Canna apenas permite ligações a partir de sockets UNIX quando a "
+"opção `-inet' não é especificada. Isto significa que quando o servidor Canna "
+"é iniciado sem a opção `-inet', só clientes a correr no mesmo anfitrião se "
+"podem ligar ao servidor. Alguns clientes, tais como o `egg' e o `yc-el' não "
+"suportam sockets UNIX e necessitam a opção `-inet' mesmo estando a correr no "
+"mesmo anfitrião."
+
+#. Type: boolean
+#. Description
+#: ../templates:2001
+#, fuzzy
+msgid ""
+"If you want to connect to this Canna server from remote hosts, or if you "
+"want to use INET-domain-only software, you should run the server with the `-"
+"inet' option."
+msgstr ""
+"Se deseja poder ligar-se a este servidor Canna a partir de anfitriões "
+"remotos ou se quer usar sofware que só conhece o dominio INET, deve correr o "
+"servidor com a opção `-inet'."
+
+#. Type: boolean
+#. Description
+#: ../templates:3001
+msgid "Manage /etc/hosts.canna with debconf ?"
+msgstr "Gerir o /etc/hosts.canna com o debconf?"
+
+#. Type: boolean
+#. Description
+#: ../templates:3001
+#, fuzzy
+msgid "/etc/hosts.canna controls which hosts can connect to this server."
+msgstr ""
+"o /etc/hosts.canna controla que anfitriões se podem ligar a este servidor."
+
+#. Type: boolean
+#. Description
+#: ../templates:3001
+msgid ""
+"By default /etc/hosts.canna will be managed with debconf. Refuse here if you "
+"want to manage /etc/hosts.canna yourself."
+msgstr ""
+"Por omissão o /etc/hosts.canna vai ser gerido com o debconf. Recuse se "
+"quiser gerir o /etc/hosts.canna por si."
+
+#. Type: string
+#. Description
+#: ../templates:4001
+#, fuzzy
+msgid "Please enter the name of each host allowed to connect to this server"
+msgstr ""
+"Por favor introduza o nome dos anfitriões permitidos a ligar-se a este "
+"servidor"
+
+#. Type: string
+#. Description
+#: ../templates:4001
+#, fuzzy
+msgid ""
+"Please enter the names of the hosts allowed to connect to this Canna server, "
+"separated by spaces."
+msgstr ""
+"Por favor introduza os nomes dos anfitriões permitidos a ligar-se a este "
+"servidor Canna separados por espaços."
+
+#. Type: string
+#. Description
+#: ../templates:4001
+#, fuzzy
+msgid ""
+"`unix'  is a special notation for allowing access via UNIX domain sockets."
+msgstr "`unix' é uma notação especial para permitir o acesso via sockets UNIX."
+
+#. Type: select
+#. Description
+#: ../libcanna1g.templates:1001
+msgid "Canna input style"
+msgstr "Estilo de input do Canna"
+
+#. Type: select
+#. Description
+#: ../libcanna1g.templates:1001
+#, fuzzy
+msgid ""
+"Please choose the default canna input style below, which will be installed "
+"if there is no previous configuration:"
+msgstr ""
+"Por favor escolha o estilo de input do canna das opções em baixo. Será "
+"instalado se não houver configuração prévia:"
+
+#. Type: select
+#. Description
+#: ../libcanna1g.templates:1001
+#, fuzzy
+msgid ""
+" verbose - Canna3.5 default style with verbose comments\n"
+" 1.1     - old Canna style (ver. 1.1)\n"
+" 1.2     - old Canna style (ver. 1.2)\n"
+" jdaemon - jdaemon style\n"
+" just    - Justsystem ATOK like style\n"
+" lan5    - LAN5 like style\n"
+" matsu   - MATSU word processor like style\n"
+" skk     - SKK like style\n"
+" tut     - for TUT-Code\n"
+" unix    - UNIX style\n"
+" vje     - vje like style\n"
+" wx2+    - WX2+ style"
+msgstr ""
+" verbose - Canna3.5 default style with verbose comments\n"
+" 1.1     - old Canna style (ver. 1.1)\n"
+" 1.2     - old Canna style (ver. 1.2)\n"
+" jdaemon - jdaemon style\n"
+" just    - Justsystem ATOK like style\n"
+" lan5    - LAN5 like style\n"
+" matsu   - MATSU word prosessor like style\n"
+" skk     - SKK like style\n"
+" tut     - for TUT-Code\n"
+" unix    - UNIX style\n"
+" vje     - vje like style\n"
+" wx2+    - WX2+ style"
