@@ -1,9 +1,10 @@
+# Esko Arajärvi <edu@iki.fi>, 2009.
 msgid ""
 msgstr ""
 "Project-Id-Version: canna 3.7p3-6\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2006-10-29 11:01+0100\n"
-"PO-Revision-Date: 2008-03-05 22:21+0200\n"
+"Report-Msgid-Bugs-To: canna@packages.debian.org\n"
+"POT-Creation-Date: 2009-05-03 07:53+0200\n"
+"PO-Revision-Date: 2009-04-29 22:21+0300\n"
 "Last-Translator: Esko Arajärvi <edu@iki.fi>\n"
 "Language-Team: Finnish <debian-l10n-finnish@lists.debian.org>\n"
 "MIME-Version: 1.0\n"
@@ -11,149 +12,138 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Poedit-Language: Finnish\n"
 "X-Poedit-Country: FINLAND\n"
+"X-Generator: Lokalize 0.3\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. Type: boolean
 #. Description
-#: ../templates:1001
-msgid "Do you want to run the Canna server ?"
-msgstr "Ajetaanko Canna-palvelinta?"
+#: ../templates:2001
+msgid "Should the Canna server run automatically?"
+msgstr "Tulisiko Canna-palvelin käynnistää automaattisesti?"
 
 #. Type: boolean
 #. Description
-#: ../templates:1001
+#: ../templates:2001
 msgid ""
 "This package contains the Canna server and server-related utilities. If you "
-"are only interested in these utilities, you can disable the Canna server "
-"here."
+"are only interested in these utilities, you can disable the Canna server now."
 msgstr ""
 "Tämä paketti sisältää Canna-palvelimen ja siihen liittyviä työkaluja. Jos "
-"halutaan käyttää vain näitä työkaluja, Canna-palvelin voidaan passivoida "
-"tässä."
-
-#. Type: boolean
-#. Description
-#: ../templates:2001
-msgid "Do you want to connect to the Canna server from a remote host?"
-msgstr "Tulisiko Canna-palvelimen sallia etäyhteyksiä?"
-
-#. Type: boolean
-#. Description
-#: ../templates:2001
-msgid ""
-"The Canna server only allows connections via UNIX domain sockets when the `-"
-"inet' option is not specified.  This means that when the Canna server is "
-"started without the `-inet' option, only clients which run on the same host "
-"can connect to the server. Some clients such as, `egg' and `yc-el', do not "
-"support UNIX domain socket and require the `-inet' option, even if they run "
-"on the same host."
-msgstr ""
-"Canna-palvelin sallii yhteydet vain UNIXin pistokkeiden kautta, jos "
-"valitsinta ”-inet” ei ole annettu. Tämä tarkoittaa, että kun Canna-palvelin "
-"on käynnistetty ilman valitsinta ”-inet”, vain samalla koneella olevat "
-"asiakkaat voivat ottaa yhteyden palvelimeen. Jotkin asiakkaat, kuten ”egg” "
-"ja ”yc-el” eivät tue Unixin pistokkeita ja vaativat ”-inet”-valitsimen, "
-"vaikka niitä ajettaisiin samalla koneella."
-
-#. Type: boolean
-#. Description
-#: ../templates:2001
-msgid ""
-"If you want to connect to this Canna server from remote hosts, or if you "
-"want to use INET-domain-only software, you should run the server with the `-"
-"inet' option."
-msgstr ""
-"Jos Canna-palvelimeen halutaan ottaa yhteyttä toisilta koneilta tai jos "
-"käytetään ohjelmia, jotka osaavat käyttää vain INET-yhteyksiä, palvelinta "
-"tulisi ajaa valitsimen ”-inet” kanssa."
+"haluat käyttää vain kyseisiä työkaluja, voit poistaa Canna-palvelimen "
+"käytöstä tässä."
 
 #. Type: boolean
 #. Description
 #: ../templates:3001
-msgid "Manage /etc/hosts.canna with debconf ?"
-msgstr "Hallinnoidaanko tiedostoa /etc/hosts.canna debconfilla?"
-
-#. Type: boolean
-#. Description
-#: ../templates:3001
-msgid "/etc/hosts.canna controls which hosts can connect to this server."
-msgstr ""
-"/etc/hosts.canna kontrolloi mitkä koneet voivat ottaa yhteyden palvelimelle."
+msgid "Should the Canna server run in network mode?"
+msgstr "Tulisiko Canna-palvelinta ajaa verkkotilassa?"
 
 #. Type: boolean
 #. Description
 #: ../templates:3001
 msgid ""
-"By default /etc/hosts.canna will be managed with debconf. Refuse here if you "
-"want to manage /etc/hosts.canna yourself."
+"By default the Canna server will run without support for network "
+"connections, and will only accept connections on UNIX domain sockets, from "
+"clients running on the same host."
 msgstr ""
-"Oletuksena tiedostoa /etc/hosts.canna hallinnoi debconf. Älä valitse tätä, "
-"jos haluat hallinnoida kyseistä tiedostoa itse."
+"Canna-palvelin ei oletuksena tue verkkoyhteyksiä vaan hyväksyy vain samalta "
+"koneelta UNIX-pistokkeiden kautta tulevat yhteydet."
+
+#. Type: boolean
+#. Description
+#: ../templates:3001
+msgid ""
+"If you choose this option, network support will be activated, and the Canna "
+"server will accept connections on TCP sockets from clients that may be on "
+"remote hosts. Some clients (such as egg and yc-el) require this mode even if "
+"they run on the local host."
+msgstr ""
+"Jos valitset tämän vaihtoehdon, verkkotuki otetaan käyttöön ja Canna-"
+"palvelin hyväksyy myös TCP-yhteydet asiakkailta, jotka saattavat olla "
+"toisilla koneilla. Jotkin asiakkaat (kuten egg ja yc-el) vaativat tämän "
+"tilan, vaikka niitä ajettaisiin samalla koneella."
+
+#. Type: boolean
+#. Description
+#: ../templates:4001
+msgid "Manage /etc/hosts.canna automatically?"
+msgstr "Hallinnoidaanko tiedostoa /etc/hosts.canna automaattisesti?"
+
+#. Type: boolean
+#. Description
+#: ../templates:4001
+msgid ""
+"The /etc/hosts.canna file lists hosts allowed to connect to the Canna server."
+msgstr ""
+"Tiedosto /etc/hosts.canna sisältää luettelon koneista, joilta Canna-"
+"palvelimeen saa ottaa yhteyden."
+
+#. Type: boolean
+#. Description
+#: ../templates:4001
+msgid ""
+"You should not accept this option if you prefer managing the file's contents "
+"manually."
+msgstr ""
+"Älä valitse tätä vaihtoehtoa, jos haluat hallinnoida tiedoston sisältöä "
+"käsin."
 
 #. Type: string
 #. Description
-#: ../templates:4001
-msgid "Please enter the name of each host allowed to connect to this server"
-msgstr "Nimeä koneet, jotka saavat ottaa yhteyden palvelimeen:"
+#: ../templates:5001
+msgid "Hosts allowed to connect to this Canna server:"
+msgstr "Koneet, joilta tähän Canna-palvelimeen saa ottaa yhteyden:"
 
 #. Type: string
 #. Description
-#: ../templates:4001
+#: ../templates:5001
 msgid ""
 "Please enter the names of the hosts allowed to connect to this Canna server, "
 "separated by spaces."
 msgstr ""
-"Anna välilyönnein eroteltuina kaikkien niiden koneiden nimet, jotka saavat "
-"ottaa yhteyden Canna-palvelimeen."
+"Anna välilyönnein eroteltuina kaikkien niiden koneiden nimet, joilta Canna-"
+"palvelimeen saa ottaa yhteyden."
 
 #. Type: string
 #. Description
-#: ../templates:4001
-msgid ""
-"`unix'  is a special notation for allowing access via UNIX domain sockets."
-msgstr "Nimi ”unix” sallii yhteydet UNIXin pistokkeiden kautta."
+#: ../templates:5001
+msgid "You can use \"unix\" to allow access via UNIX domain sockets."
+msgstr "Valinta ”unix” sallii yhteydet UNIXin pistokkeiden kautta."
 
 #. Type: select
 #. Description
-#: ../libcanna1g.templates:1001
-msgid "Canna input style"
+#: ../libcanna1g.templates:2001
+msgid "Canna input style:"
 msgstr "Cannan syöttötyyli:"
 
 #. Type: select
 #. Description
-#: ../libcanna1g.templates:1001
+#: ../libcanna1g.templates:2001
 msgid ""
-"Please choose the default canna input style below, which will be installed "
-"if there is no previous configuration:"
+"Please choose the default Canna input style:\n"
+" verbose: Canna3.5 default style with verbose comments;\n"
+" 1.1    : old Canna style (ver. 1.1);\n"
+" 1.2    : old Canna style (ver. 1.2);\n"
+" jdaemon: jdaemon style;\n"
+" just   : JustSystems ATOK style;\n"
+" lan5   : LAN5 style;\n"
+" matsu  : Matsu word processor style;\n"
+" skk    : SKK style;\n"
+" tut    : TUT-Code style;\n"
+" unix   : UNIX style;\n"
+" vje    : vje style;\n"
+" wx2+   : WX2+ style."
 msgstr ""
-"Valitse alta Cannan oletussyöttötyyli, jota käytetään, jos aikaisempia "
-"asetuksia ei ole:"
-
-#. Type: select
-#. Description
-#: ../libcanna1g.templates:1001
-msgid ""
-" verbose - Canna3.5 default style with verbose comments\n"
-" 1.1     - old Canna style (ver. 1.1)\n"
-" 1.2     - old Canna style (ver. 1.2)\n"
-" jdaemon - jdaemon style\n"
-" just    - Justsystem ATOK like style\n"
-" lan5    - LAN5 like style\n"
-" matsu   - MATSU word processor like style\n"
-" skk     - SKK like style\n"
-" tut     - for TUT-Code\n"
-" unix    - UNIX style\n"
-" vje     - vje like style\n"
-" wx2+    - WX2+ style"
-msgstr ""
-" verbose - Canna3.5:n oletustyyli yksityiskohtaisin kommentein\n"
-" 1.1     - vanha Canna-tyyli (versio 1.1)\n"
-" 1.2     - vanha Canna-tyyli (versio 1.2)\n"
-" jdaemon - jdaemon-tyyli\n"
-" just    - Justsystem ATOK -tyyppinen tyyli\n"
-" lan5    - LAN5-tyyppinen tyyli\n"
-" matsu   - MATSU-kirjoituskone-tyyppinen tyyli\n"
-" skk     - SKK-tyyppinen tyyli\n"
-" tut     - TUT-Code\n"
-" unix    - UNIX-tyyli\n"
-" vje     - vje-tyyppinentyyli\n"
-" wx2+    - WX2+-tyyli"
+"Valitse Cannan syöttötyylin oletusarvo:\n"
+" verbose: Canna3.5:n oletustyyli yksityiskohtaisin kommentein\n"
+" 1.1    : vanha Canna-tyyli (versio 1.1)\n"
+" 1.2    : vanha Canna-tyyli (versio 1.2)\n"
+" jdaemon: jdaemon-tyyli\n"
+" just   : JustSystems ATOK -tyyli\n"
+" lan5   : LAN5-tyyli\n"
+" matsu  : MATSU-kirjoituskonetyyli\n"
+" skk    : SKK-tyyli\n"
+" tut    : TUT-Code-tyyli\n"
+" unix   : UNIX-tyyli\n"
+" vje    : vje-tyyli\n"
+" wx2+   : WX2+-tyyli"
