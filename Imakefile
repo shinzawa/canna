@@ -88,6 +88,7 @@ cannaconf.h: Canna.conf
 	 echo "/* for lib/canna */";\
 	 echo "#define CANNALIBDIR \"$(cannaLibDir)\""; \
 	 echo "#define SUPPORT_OLD_WCHAR $(supportOldWchar)"; \
+	 echo "#define CANNASHAREDIR \"$(cannaShareDir)\""; \
 	 echo "/* for scripts */";\
 	 echo "#define CANNABINDIR $(cannaBinDir)"; \
 	 echo "/* others */";\
