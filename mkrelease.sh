@@ -3,10 +3,10 @@
 set -e
 set -x
 cp Canna.conf.dist Canna.conf
-autoconf2.50
-autoheader2.50
+autoconf
+autoheader
 rm -rf autom4te.cache
 cd canuum
-autoconf2.13
-autoheader2.50
+autoconf
+autoheader
 rm -rf autom4te.cache
