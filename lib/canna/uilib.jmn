@@ -687,7 +687,7 @@ KC_QUERYMAXMODESTR \- モード表示文字列の最大長を求める．
 .sp
 .RE
 .\" @(#)kanji.man	1.5	89/06/30 09:13:01
-.TH XLookupKanjiString 3K "1 September 1988" "X Version 11"
+.TH XLookupKanjiString 3 "1 September 1988" "X Version 11"
 .SH 名称
 XLookupKanjiString \- キーボード入力の漢字文字列への変換
 .SH 記述形式
