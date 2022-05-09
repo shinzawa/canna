@@ -6,6 +6,8 @@ export DH_VERBOSE=1
 
 export DEB_BUILD_MAINT_OPTIONS = hardening=+all
 
+# Ensure texlive respects SOURCE_DATE_EPOCH
+export FORCE_SOURCE_DATE=1
 
 export DPKG_EXPORT_BUILDFLAGS = 1
 include /usr/share/dpkg/default.mk
@@ -57,6 +59,9 @@ override_dh_install:
 		$(CURDIR)/debian/tmp/usr/lib/canna/debian-template/
 	chown -R root:root $(CURDIR)/debian/tmp/usr/lib/canna/debian-template/
 	dh_install --sourcedir=debian/tmp
+
+override_dh_missing:
+	dh_missing --list-missing
 
 %:
 	dh $@
