@@ -62,6 +62,76 @@ Files: debian/update-canna-dics_dir
 Copyright: 2001-2003 ISHIKAWA Mutsumi <ishikawa@debian.org>
 License: GPL-2
 
+Files: debian/cs.po
+Copyright: 2009 Miroslav Kure <kurem@debian.cz>
+License: GPL-2
+
+Files: debian/da.po
+Copyright: 2010 Joe Hansen <joedalton2@yahoo.dk>
+License: GPL-2
+
+Files: debian/de.po
+Copyright: 2004-2009 Erik Schanze <eriks@debian.org>
+License: GPL-2
+
+Files: debian/es.po
+Copyright: 2005 César Gómez Martín <cesar.gomez@gmail.com>
+           2009 Francisco Javier Cuadrado <fcocuadrado@gmail.com>
+License: GPL-2
+
+Files: debian/fi.po
+Copyright: 2009 Esko Arajärvi <edu@iki.fi>
+License: GPL-2
+
+Files: debian/fr.po
+Copyright: 2006-2009 Christian Perrier <bubulle@debian.org>
+License: GPL-2
+
+Files: debian/gl.po
+Copyright: 2007 Jacobo Tarrio <jtarrio@debian.org>
+           2009 marce villarino <mvillarino@users.sourceforge.net>
+License: GPL-2
+
+Files: debian/it.po
+Copyright: 2009 Vincenzo Campanella <vinz65@gmail.com>
+License: GPL-2
+
+Files: debian/ja.po
+Copyright: 2009 Hideki Yamane (Debian-JP) <henrich@debian.or.jp>
+License: GPL-2
+
+Files: debian/nl.po
+Copyright: 2004 Luk Claes <luk.claes@ugent.be>
+           2012 Jeroen Schot <schot@a-eskwadraat.nl>
+License: GPL-2
+
+Files: debian/pt_BR.po
+Copyright: 2004 Andre Luis Lopes <andrelop@debian.org>
+           2023 Paulo Henrique de Lima Santana (phls)
+License: GPL-2
+
+Files: debian/pt.po
+Copyright: 2006 Ricardo Silva <ardoric@gmail.com>
+           2009 António Moreira <antoniocostamoreira@gmail.com>
+License: GPL-2
+
+Files: debian/ru.po
+Copyright: 2006 Yuri Kozlov <kozlov.y@gmail.com>
+           2009 Sergey Alyoshin <alyoshin.s@gmail.com>
+License: GPL-2
+
+Files: debian/sv.po
+Copyright: 2009 Martin Bagge <brother@bsnet.se>
+License: GPL-2
+
+Files: debian/tr.po
+Copyright: 2008 Mert Dirik <mertdirik@gmail.com>
+License: GPL-2
+
+Files: debian/vi.po
+Copyright: 2005-2009 Clytie Siddall <clytie@riverland.net.au>
+License: GPL-2
+
 License: ISC
  Permission to use, copy, modify, and/or distribute this software for any
  purpose with or without fee is hereby granted, provided that the above
